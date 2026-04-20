@@ -1,0 +1,10 @@
+langchain
+langgraph
+langchain-groq
+chromadb
+sentence-transformers
+streamlit
+python-dotenv
+typing-extensions
+ipykernel
+notebook

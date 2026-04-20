@@ -1,0 +1,62 @@
+[
+  {
+    "id": "doc_001",
+    "topic": "Agentic AI",
+    "text": "Agentic AI refers to artificial intelligence systems that can take autonomous actions to achieve specific goals. Unlike traditional AI models that only respond to inputs, agentic systems can plan, decide, and execute multiple steps. These systems use large language models along with tools, memory, and reasoning frameworks. Agentic AI is widely used in applications such as assistants, automation systems, and decision-making platforms. The key idea is that the system behaves like an agent rather than just a model."
+  },
+  {
+    "id": "doc_002",
+    "topic": "LLM vs Agent",
+    "text": "A large language model generates responses based on patterns learned from data. However, it does not have memory, planning ability, or tool usage by default. An agent extends an LLM by adding decision-making, memory, and tool integration. While an LLM answers a question directly, an agent can decide whether to retrieve information, call a tool, or use previous conversation context. This makes agents more powerful for real-world applications."
+  },
+  {
+    "id": "doc_003",
+    "topic": "LangGraph",
+    "text": "LangGraph is a framework used to build agentic workflows using a graph structure. It allows developers to define nodes and edges representing steps in a process. Each node performs a specific task, and edges define how the flow moves between nodes. LangGraph separates routing logic from business logic, making systems more modular and scalable. It is widely used for building multi-step AI agents."
+  },
+  {
+    "id": "doc_004",
+    "topic": "StateGraph",
+    "text": "StateGraph is a core component of LangGraph. It manages the flow of data across nodes using a shared state object. The state is defined before any node functions and includes all variables required in the workflow. Each node reads from and writes to this state. Proper state design ensures smooth execution and avoids runtime errors."
+  },
+  {
+    "id": "doc_005",
+    "topic": "RAG",
+    "text": "Retrieval-Augmented Generation is a technique that combines retrieval with generation. Instead of relying only on the language model’s internal knowledge, the system retrieves relevant documents from a knowledge base and uses them as context. This improves accuracy and reduces hallucination. RAG is widely used in chatbots, assistants, and question-answering systems where domain-specific knowledge is required."
+  },
+  {
+    "id": "doc_006",
+    "topic": "ChromaDB",
+    "text": "ChromaDB is a vector database used to store embeddings of documents. Each document is converted into a numerical vector using an embedding model. When a user asks a question, the system finds similar vectors and retrieves relevant documents. This allows efficient semantic search. ChromaDB is commonly used in RAG pipelines."
+  },
+  {
+    "id": "doc_007",
+    "topic": "MemorySaver",
+    "text": "MemorySaver is used to maintain conversation history in agentic systems. Language models do not remember previous interactions by default, so MemorySaver stores past messages using a thread ID. This allows the agent to handle multi-turn conversations and maintain context. A sliding window approach is often used to limit memory size."
+  },
+  {
+    "id": "doc_008",
+    "topic": "Tool Usage",
+    "text": "Tools allow an agent to perform actions beyond text generation. Examples include calculators, APIs, or datetime functions. The agent decides when to use a tool based on the query. Tools must be designed carefully to return outputs without errors. Tool usage enhances the capability of agentic systems."
+  },
+  {
+    "id": "doc_009",
+    "topic": "Router Node",
+    "text": "The router node decides how to handle a user query. It classifies the query into categories such as retrieval, tool usage, or memory-based response. This decision is usually made using a language model prompt. The router ensures that the system uses the correct path for each query."
+  },
+  {
+    "id": "doc_010",
+    "topic": "Evaluation",
+    "text": "Evaluation ensures that the generated answer is based only on retrieved context. A faithfulness score is used to measure this. If the score is low, the system retries the answer. This helps reduce hallucination and improve reliability. Evaluation is a key component of trustworthy AI systems."
+  },
+  {
+    "id": "doc_011",
+    "topic": "Prompt Injection",
+    "text": "Prompt injection is a type of attack where the user tries to manipulate the system by giving malicious instructions, such as asking the system to ignore its safety or role instructions. A well-designed agent must resist such attacks and continue following its original instructions. Security is important in agentic AI systems."
+  },
+  {
+    "id": "doc_012",
+    "topic": "Streamlit Deployment",
+    "text": "Streamlit is a Python framework used to build web applications quickly. It allows developers to create chat interfaces for AI agents. Using Streamlit, users can interact with the assistant in a browser. Session state is used to store conversation history, and caching is used to improve performance."
+  }
+]
